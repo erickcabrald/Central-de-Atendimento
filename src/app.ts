@@ -2,7 +2,7 @@ import Fastify from "fastify";
 import cors from "@fastify/cors";
 import jwt from "@fastify/jwt";
 
-import { env } from "./generated/config/env.js";
+import { env } from "./config/env.js";
 import { prisma } from "./lib/prisma.js";
 
 import authRoutes from "./modules/auth/auth.routes.js";
