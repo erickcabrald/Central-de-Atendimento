@@ -25,8 +25,9 @@ export async function buildApp() {
   });
 
   // CORS
+  // CORS - liberado temporariamente para testes
   await app.register(cors, {
-    origin: env.FRONTEND_URL,
+    origin: true,
   });
 
   // JWT

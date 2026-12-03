@@ -14,8 +14,6 @@ const envSchema = z.object({
 
   JWT_SECRET: z.string().min(32),
 
-  FRONTEND_URL: z.string().url(),
-
   GEMINI_API_KEY: z.string().min(1),
 
   SUPABASE_URL: z.string().url(),
